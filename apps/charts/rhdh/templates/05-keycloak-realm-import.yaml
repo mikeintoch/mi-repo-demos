@@ -1093,7 +1093,7 @@ items:
           protocolMapper: oidc-usersessionmodel-note-mapper
         publicClient: false
         redirectUris:
-        - https://{{ .Values.rhdh.name }}.{{ .Values.clusterDomain}}/api/auth/oidc/handler/frame
+        - https://{{ .Values.rhdh.name }}.{{ .Values.clusterDomain}}/api/auth/keycloak/handler/frame
         secret: hj6tBlXDh4jvSDIHEXmZFQpgJAW4dMZw
         serviceAccountsEnabled: true
         standardFlowEnabled: true
