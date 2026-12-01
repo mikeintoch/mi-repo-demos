@@ -8,8 +8,8 @@ keycloak:
   name: keycloak
   namespace: keycloak
   realmName: backstage
-  clientId: backstage
-  secret: hj6tBlXDh4jvSDIHEXmZFQpgJAW4dMZw
+  clientId: backstage-plugin
+  secret: x8t7cYQnSYF8KZciSqD1y4NAZtCL9A3f
 
 kubernetes:
   apiUrl: https://api.<cluster-domain>:6443
